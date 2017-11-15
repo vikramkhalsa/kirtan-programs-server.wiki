@@ -33,6 +33,29 @@ to admin page (only 1 moderate button, correct link to add programs)
 
 ***
 ### Jan 2017
+ Updated ui of programs listing to use bootstrap, have nav header and …
+
+…responsive toggle button styles to be as similar as mobile app ui
+ updated all files to work with new server and database at sikh.events…
+
+…. Also moved header redirecting php code to the top to make it work properly and adjusted mysqli close to use conn instead of string (because server was complaining)
+ Shared menu navbar header for all files
+
+-turned programs listings page into index (main page)
+-split navbar into header.html and navbar.css shared in all pages
+-updated pages to use shared header
+-added php page to return all locations as json for dynamic app updates
+- fixed php redirects by moving to top because new server was
+complaining
+- fixed submit edit to work with new server db
+ Minor style changes
+
+-Styled submit program form with bootstrap
+-fixed missing admin link on isangat page
+-added edge padding on main page
+-fixed header bar to highlight selected page with JS/jQuery
+-fixed error handler on submit program page.
+Email doesn't work for some reason!
 
 
 ***
