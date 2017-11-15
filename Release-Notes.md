@@ -60,6 +60,76 @@ Email doesn't work for some reason!
 
 ***
 
+### March 2017
+
+
+ info description button
+
+added popup button to display detailed info
+converted description control in submit form from textbox to text area
+to allow user to input more text easily.
+
+ Polish UI
+
+Styled Login and new user page with header menu and bootstrapped
+controlls
+Added ekhalsa page into website.
+
+ Added support for user types, admin
+
+took out hardcoded check for "vikram" and replaced with check for
+usertype "admin" in session variable. user type is "user" by default.
+Only way to give user admin rights is by modifying db directly (for now)
+
+ Added Event type support to submit/edit events
+
+Added header/styling to program committed page.
+Updated commit page to put event type in db.
+update submit page to allow event type selection and post it.  When
+modifying, original type does not show. (fix later).
+Updated column headers on admin page to show type
+
+ Added Zip to events and location adding from event
+
+changed send to email,
+added zip code in commit, submit, admin pages,
+added ability to add location from existing event to locations table.
+
+ Added User account dashboard page
+
+Now page will show for all users with different functionality enabled
+for admins. Users can log out, edit, delete, and clone events that they
+have submitted. Added logout functionality.
+Styles buttons.
+
+ Styled event submission message
+
+used bootstrap to style and show friendlier message for submitted event
+confirmation
+ Added client-side form validation and enhancements
+
+-Added client side form validation for submitting program and new user
+using html5 tags
+-Added css styling for validation states
+-updated form to autofill zip
+-added proper labels for form elements
+-added placeholder values and show required fields
+
+ export to ical, auto locations from table
+
+-Don't update user when editing an event. (so admin doesn't overwrite
+other's programs).
+-Get locations directly from locationtable through PHP and put into JS
+for autocomplete, instead of from json file. Less work for client.
+Improve control validation and styling
+-Added ability to export event to .ical file (should work in all
+browsers)
+-minor bugfix to escape quotes in description
+
+ fix for required fields styling
+
+to show asterisk on all except date
+***
 
 
 
