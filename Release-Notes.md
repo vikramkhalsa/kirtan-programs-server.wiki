@@ -247,7 +247,75 @@ private locations on per user basis
 ***
 
 
+### June 2017
 
+ improve new location validation and styling
+
+validate location on lose focus,
+show styled info message if location is invalid, check again on form
+submit otherwise cancel.
+set address on new location create, fadeout after delay,
+use class for required *.
+Moved location input into a group to have add new button in the control.
+
+TODO: format code and comment
+
+ fixed formatting and indentation
+
+for most files. updated location submit to return id of newly created
+location
+
+-get isangat/ekhalsa from api instead of displaying iframes
+-updated isangat getter to remove newline chars so description works for
+web and mobile apps.
+-added camp to header drop down
+
+ Support for regions on main site and API
+
+-require region when creating/submitting new location
+-return all regions or only regions which currently have events in
+getlocations API
+-allow querying events by region in getprograms API
+-added metadata to index for whatsapp and social media sharing
+-show end date for multi-day events
+-ability to show events by region on main website
+
+***
+
+### July 2017
+ Support for image and link per event
+
+-Be able to submit,edit, and commit an image url and a website url for
+each event.
+-show link and poster on main page
+-Update some formatting and comments on getprograms page, replace
+newlines with html <br>
+fized z indexing of add new location inputs on submitprogram page
+
+ Completed single event page, img thumbnails & links
+
+show poster image thumbnail and popup for events on main page,
+allow getting a single event by id on getprograms page,
+styled and completed single event page
+
+***
+
+### August 2017
+ send email when event gets approved
+
+send email to user when their event gets approved, (still having issues
+with hotmail, server config?)
+- apisupport for alexa skill
+
+***
+
+### October 2017
+
+***
+
+### November 2017
+
+***
 
 
 
