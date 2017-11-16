@@ -130,6 +130,123 @@ browsers)
 
 to show asterisk on all except date
 ***
+### April 2017
+
+-removed old datetime picker
+-switched to jquery based datepicker with time addon
+-allowed am/pm and 12 hr time for better user experience
+-originally was trying to separate fields into date/time/ampm and merge
+them together onsubmit(). left in code but NOT using this. The datetime
+values get copied to hidden field and formatted live, which is used to
+POST to db.
+
+ fixes for new datetime control
+
+-fix showing correct friendly datetime format on edit ( so control can
+parse it)
+-fix real values to be set on hidden controls on edit (in case they
+don't get changed!)
+
+ get programs from multiple sources and retrun through source API
+
+add ekhalsa source parser,
+get programs takes soruce query param to retrun specific sources for
+mobile apps (and eventually webapp) so there will be no need for iframes
+
+ started working on recurring events, added dev file
+
+added dev version of submitprograms to prevent modifying live site,
+started implementing recurring events
+WIp recurrence implementation 
+ WIP Cleanup recurring events, almost complete
+
+cleaned up dev_submit program and recurring events implementation, added
+play store links to home page
+
+ finished recurrence implementation for Daily repeating events
+
+-fixed rrule not getting set on edit/clone event and set to null if
+blank
+-added dev changes from recurevents into get programs
+-updated webite to use API for source instead of querying db directly
+(getprograms.php )
+-updated submitprogram to put blank recurr value for non recur events
+
+***
+
+### May 2017
+ style update and minor bug fixes
+
+-updated commit to not auto approve on edit.
+-added new logo to header bar and link to help page
+- added help page/faq
+-added google analytics
+-fixed submit page to show correct event time on edit
+
+ minor security fixes
+
+check for login on submit edits and commit program, redirect with
+relative path to not lose https, don't reveal if username exists
+
+ minor security fixes and ui tweaks
+
+-check for admin user role in submitedit.php to approve/disprove/add
+locations
+-properly delete session cookies on logout
+-fixed recurence panel showing by default
+-improved error message styling on login
+-removed unused code
+
+Submitprogram Page:
+-Escape html from db values
+-Show correct recurrence value on edit
+-use actual value from form for recurrence instead of harcoded
+
+Newuser.php:
+- Show styled success & error messages
+-Email admin on new user registration
+-enforce maxlength on form inputs
+
+Getprograms.php:
+-Handle weekly recurrence case
+
+Eventdetails.php
+- new page to view single event details by id. Needs styling
+
+-added back query events by location name or type
+-added option to filter by kirtan or katha types from nav bar on website
+-take filter type as query param on main page of site
+-only autocomplete 'public' locations (adding private  locations feature
+in future)
+-only change enddate when startdate is modified IF enddate is empty. add
+2 hrs to start date. on submitprograms page.
+
+-added new POST endpoint to create locations in database (from
+submitprogram page)
+-modified commitprogram to commit event with location id and not commit
+address info with event in db
+-modified getlocations to return unique states (until we make regions?)
+used for dynamic location menu in app
+-modified getprograms to return events in the same format to support
+apps existing API by using foreign key to get address from location.
+-modified programsadmin to get events location infro from foreign key as
+above^, not display zip
+-modified submitprogram to allow adding new locations from inline
+mini-form using ajax postback. new events get location id set in hidden
+field based on selected location. if user creates a new location,
+validate server side through addlocation and set fields in gui and
+hidden id field. If editing event, get location info from id. added
+animations for location form and recurrence form
+
+DB schema - modified events table to location id column which is foreign
+key to location id in locations table. modified locations to have
+address, city, state, zip, and private owner fields.
+
+TODO: add front end for managing/editing/deleting locations. Show
+private locations on per user basis
+***
+
+
 
 
 
