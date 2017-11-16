@@ -310,7 +310,55 @@ with hotmail, server config?)
 ***
 
 ### October 2017
+added support for reading back monthly recurrence events
+-added support for adding/editing monthly recurrence events in GUI
+-add link to amazon android app
+-only show locations whivh have programs (wastes less space in app side
+panel)
+improved styling
+-added akj and samagams as sources (parsers separate)
 
+ Reset Password flow and ability to view past events
+
+-Enabled viewing past events by day through query param in
+getprograms.php and through GUI in index.php.
+- Added reset password functionality in resetpassword.php. Generates
+secure token and sends email to user account with link. Handles link and
+prompts user to create new password.
+- Added link to reset password on failed login attempt
+- Improved space/formatting and added minimum password length
+restriction in newuser.php
+
+ Server side validation and some bug fixes.
+
+-Fix for end time being earlier than start time breaking recurring
+events by setting duration to 2 hrs if it was negative
+-fix for getting single page event details for recurring events by
+letting them have just 1 ID. Doesn't seem to have any adverse effects.
+-fix to able to get an event by id in the past
+-Added validation in commitprogram.php to make sure required values are
+present and end time isn't before start time.
+- Show better error message for bad requests on single events detail
+page.
+-Added comments and improved formatting of submitprogam.php,
+getprograms.php, commitprogram.php, event details.php
+
+ Added Location Management.
+
+-Added ability to delete and edit locations in api backend
+(addlocation.php)
+-added form for editing existing locations and deleting them (admins
+only). Copied from submitprogram.php but also displays existing values
+for edited locations. Should be shared and reused on that page if
+possible.
+-Added page to view all locations (for admin) or locations you have
+added (for owners) along with edit links for each location.
+locationsadmin.php. Currently only people who added the location can
+view/edit them, and only admins can delete. Need to figure out manager
+roles..
+-Added comments and improved formatting of addlocation.php
+= minor styling improvements in programsadmin.php and added links to
+reset password and manage locations.
 ***
 
 ### November 2017
