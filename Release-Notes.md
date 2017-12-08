@@ -363,6 +363,23 @@ reset password and manage locations.
 
 ### November 2017
 
+-Added favicon to website with variations for different platforms like
+pinning as a shortcut on native devices.
+- updated admin interface to have edit location links built in.
+- consolidated external sources under one menu item, finally checked in
+additional parsers.
+- Added ability to import an event's details from its facebook link
+using fb API. includes backend and gui
+-limited max width of page content for better readability
+-updated help page
+- added caching to akj parser to improve performance and limit server to
+server calls
+- added basic users management page (admin only, read only for now)
+-added additional functionality to try and match location if exists
+during facebook event import in submitprogram.php, and improved code
+formatting
+-Improved formatting of code in index.php and added message in case of
+error.
 ***
 
 
